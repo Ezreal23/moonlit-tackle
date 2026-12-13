@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moonlit Tackle — a night-market fishing game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="lake" width="1200" height="750"
+    aria-label="Moonlit Tackle: cast from a lantern dock, hook the bite, fight the fish, sell the catch, upgrade your tackle."></canvas>
+  <p id="fallback">Hold <strong>SPACE</strong> and release to cast · press SPACE on the
+    <strong>!</strong> to hook · hold SPACE to reel, ease off in the red ·
+    <strong>S</strong> shop · <strong>L</strong> log · <strong>B</strong> bait · <strong>R</strong> restart</p>
+</main>
+<script src="src/seeded-rng.js"></script>
+<script src="src/fish-library.js"></script>
+<script src="src/tackle-shop.js"></script>
+<script src="src/day-state.js"></script>
+<script src="src/cast-and-reel.js"></script>
+<script src="src/render-lake.js"></script>
+<script src="src/boot-game.js"></script>
+</body>
+</html>
