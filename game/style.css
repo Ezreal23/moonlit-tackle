@@ -1,0 +1,42 @@
+/* Moonlit Tackle page shell: the lake fills the window, letterboxed. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #05091a;
+  min-height: 100%;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+}
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px;
+  background:
+    radial-gradient(ellipse 90% 60% at 50% 0%, #1d2a52 0%, #05091a 70%);
+}
+#lake {
+  width: min(1200px, 98vw, calc((100vh - 64px) * 1.6));
+  height: auto;
+  aspect-ratio: 1200 / 750;
+  border-radius: 14px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 196, 110, 0.35);
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback {
+  margin: 0;
+  color: #93a8cc;
+  font-size: 14px;
+  text-align: center;
+}
+#fallback strong { color: #ffd76a; }
+/* Screenshot scenes (?shot=cover|fight|catch|shop): canvas fills the frame. */
+body.shot #stage { padding: 0; gap: 0; min-height: 0; }
+body.shot #lake { width: 1200px; height: 750px; border-radius: 0; box-shadow: none; }
+body.shot #fallback { display: none; }
